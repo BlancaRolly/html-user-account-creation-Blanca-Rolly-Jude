@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create User Account</title>
+</head>
+<body>
+    <h1>Create Your Account</h1>
+    <p>Step 2 of 2: Security Credentials</p>
+
+    <form action="registration_success.html" method="post">
+
+        <fieldset>
+            <legend>Account Security</legend>
+
+            <label for="username">Username:</label><br>
+            <input  type="text" id="username" name="username"
+                    placeholder="e.g. IT_Student2026"
+                    required minlength="5"
+                    maxlength="15"><br>
+            <small>Must be 5-15 characters long.</small><br><br>
+
+            <label for="confirm_password">Confirm Password:</label><br>
+            <input type="password" id="confirm_password" name="confirm_password" require><br><br>
+
+            <input for="checkbox" id="terms" name="terms" required><br>
+            <label for="terms">I agree to the <a href="#">IT Department's Acceptable Use Policy</a></label>
+        </fieldset>
+
+        <br>
+
+        <button type="button" onclick="history.back()">Back to Personal Info</button>
+        <button type="submit">Complete Registration</button>
+        <button type="resent">Clear Form</button>
+    </form>
+
+    <br>
+<footer>
+    &copy:Rj 2026
+</footer>
+
+</body>
+</html>
